@@ -1,12 +1,11 @@
 # unauth
 
-We publish the paths attackers request when they loot coding-agent
-credentials, and we name the internet doors those paths walk through.
+Someone asked our n8n decoy for `.claude` files. We published the list.
 
-**Proof:** [unauth.dev/loot](https://unauth.dev/loot). 102 GET paths, one
-session, 10 August 2026. The list is the request set, not files stolen.
+**The list:** [unauth.dev/loot](https://unauth.dev/loot). 102 GET paths, one
+session, 10 August 2026. What they asked for, not what they stole.
 
-**CI gate:** [`unauthdev/aicheck-scan`](https://github.com/unauthdev/aicheck-scan)
+**CI:** [`unauthdev/aicheck-scan`](https://github.com/unauthdev/aicheck-scan)
 fails the build if `.claude` / `.codex` / `.qwen` land in git. No network.
 
 ```yaml
